@@ -1,0 +1,22 @@
+{
+  "airline_name": "Conner Air",
+  "money": 2500000,
+  "fleet": [
+    {
+      "type": "B737-800",
+      "quantity": 3,
+      "range_nm": 2935,
+      "capacity": 160
+    }
+  ],
+  "routes": [
+    {
+      "origin": "DTW",
+      "destination": "ORD",
+      "distance_nm": 235,
+      "aircraft": "B737-800",
+      "profit_per_day": 45000
+    }
+  ],
+  "day": 1
+}
